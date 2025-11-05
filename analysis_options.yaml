@@ -1,0 +1,11 @@
+# This file contains configuration settings for the Dart analyzer, specifying rules and guidelines for code analysis.
+analyzer:
+  errors:
+    unused_import: warning
+    dead_code: error
+    missing_return: error
+    unnecessary_this: warning
+  include:
+    - lib/**
+  exclude:
+    - test/**
